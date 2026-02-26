@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Todo App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>Todo Calendar</h1>
+
+      <section id="calendar-section" class="card">
+        <div class="calendar-header">
+          <button id="prev-month" aria-label="Previous month">‹</button>
+          <div id="month-label" class="month-label"></div>
+          <select id="year-select" aria-label="Select year"></select>
+          <button id="next-month" aria-label="Next month">›</button>
+        </div>
+        <div id="calendar" class="calendar"></div>
+      </section>
+
+      <section id="todos-section" class="card hidden">
+        <h2 id="todos-title"></h2>
+        <div id="todo-controls" class="input-row hidden">
+          <input id="todo-input" type="text" placeholder="Add a new todo" />
+          <button id="add-btn">Add</button>
+        </div>
+        <ul id="todos"></ul>
+      </section>
+    </main>
+    <script src="app.js"></script>
+  </body>
+</html>

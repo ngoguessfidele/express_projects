@@ -1,0 +1,11 @@
+[
+  {
+    "id": 1,
+    "bookId": 1,
+    "patronId": 1,
+    "checkoutDate": "2026-02-15T20:40:04.160Z",
+    "dueDate": "2026-03-01T20:40:04.160Z",
+    "returnDate": null,
+    "status": "active"
+  }
+]

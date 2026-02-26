@@ -1,0 +1,16 @@
+{
+  "name": "url-shortener",
+  "version": "1.0.0",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": ["url-shortener", "express"],
+  "author": "",
+  "license": "ISC",
+  "description": "A URL shortener service using Express.js and Node.js built-ins only",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}

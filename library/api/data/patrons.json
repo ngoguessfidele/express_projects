@@ -1,0 +1,29 @@
+[
+  {
+    "id": 1,
+    "name": "Alice Johnson",
+    "email": "alice@example.com",
+    "membershipId": "LIB-000001",
+    "joinDate": "2026-02-15T20:40:03.936Z",
+    "active": true,
+    "userId": 2
+  },
+  {
+    "id": 2,
+    "name": "Bob Smith",
+    "email": "bob@example.com",
+    "membershipId": "LIB-000002",
+    "joinDate": "2026-02-15T20:40:03.936Z",
+    "active": true,
+    "userId": 3
+  },
+  {
+    "id": 3,
+    "name": "Carol Nguyen",
+    "email": "carol@example.com",
+    "membershipId": "LIB-000003",
+    "joinDate": "2026-02-15T20:40:03.936Z",
+    "active": true,
+    "userId": null
+  }
+]

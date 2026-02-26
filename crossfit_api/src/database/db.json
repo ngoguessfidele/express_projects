@@ -1,0 +1,106 @@
+{
+  "workouts": [
+    {
+      "name": "Core Buster2",
+      "mode": "AMRAP 200",
+      "equipment": [
+        "rack",
+        "barbell",
+        "abmat"
+      ],
+      "exercises": [
+        "15 toes to bars",
+        "10 thrusters",
+        "30 abmat sit-ups"
+      ],
+      "trainerTips": [
+        "Split your toes to bars into two sets maximum",
+        "Go unbroken on the thrusters",
+        "Take the abmat sit-ups as a chance to normalize your breath"
+      ],
+      "id": "e8205093-4542-4651-b3a4-a867b6eb9d23",
+      "createdAt": "1/27/2026, 8:41:44 PM",
+      "updatedAt": "1/27/2026, 8:51:05 PM"
+    },
+    {
+      "name": "Core Buster3",
+      "mode": "AMRAP 20",
+      "equipment": [
+        "rack",
+        "barbell",
+        "abmat"
+      ],
+      "exercises": [
+        "15 toes to bars",
+        "10 thrusters",
+        "30 abmat sit-ups"
+      ],
+      "trainerTips": [
+        "Split your toes to bars into two sets maximum",
+        "Go unbroken on the thrusters",
+        "Take the abmat sit-ups as a chance to normalize your breath"
+      ],
+      "id": "b3cdef08-dd68-4701-9285-e54691891773",
+      "createdAt": "1/28/2026, 4:08:04 AM",
+      "updatedAt": "1/28/2026, 4:08:04 AM"
+    },
+    {
+      "name": "Core Buster4",
+      "mode": "AMRAP 200",
+      "equipment": [
+        "rack",
+        "barbell",
+        "abmat"
+      ],
+      "exercises": [
+        "15 toes to bars",
+        "10 thrusters",
+        "30 abmat sit-ups"
+      ],
+      "trainerTips": [
+        "Split your toes to bars into two sets maximum",
+        "Go unbroken on the thrusters",
+        "Take the abmat sit-ups as a chance to normalize your breath"
+      ],
+      "id": "9ab41061-f339-42af-874a-9391a2b9bf9b",
+      "createdAt": "2/9/2026, 8:28:16 AM",
+      "updatedAt": "2/9/2026, 8:28:16 AM"
+    }
+  ],
+  "users": [
+    {
+      "name": "User 1",
+      "age": "40",
+      "gender": "male"
+    },
+    {
+      "name": "User 2",
+      "age": "45",
+      "gender": "female"
+    },
+    {
+      "name": "User 3",
+      "age": "30",
+      "gender": "male",
+      "id": "3440301d-112d-4663-ac9e-2338931318f9",
+      "createdAt": "2/9/2026, 1:11:46 PM",
+      "updatedAt": "2/9/2026, 1:11:46 PM"
+    },
+    {
+      "name": "User 4",
+      "age": 30,
+      "gender": "male",
+      "id": "5103cdd1-03b2-4fd3-aa73-a7928b913162",
+      "createdAt": "2/9/2026, 1:12:11 PM",
+      "updatedAt": "2/9/2026, 1:12:11 PM"
+    },
+    {
+      "name": "User 4",
+      "age": 30,
+      "gender": "male",
+      "id": "ff8db72c-9444-4e06-ba97-e007cbc9da36",
+      "createdAt": "2/9/2026, 1:12:48 PM",
+      "updatedAt": "2/9/2026, 1:12:48 PM"
+    }
+  ]
+}

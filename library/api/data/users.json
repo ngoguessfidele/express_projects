@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "username": "admin",
+    "email": "admin@library.com",
+    "password": "$2b$10$i6x6Hky4dYbfNaZpYXWofOoYHVZU8BNh3gkTvn8o1/AbyOWafEHre",
+    "role": "admin",
+    "createdAt": "2026-02-15T20:38:48.161Z"
+  },
+  {
+    "id": 2,
+    "username": "alice",
+    "email": "alice@site.test",
+    "password": "$2b$10$xW2BUAdAg8bcEYhmdYtqHuBMPfYgy4XY9fRp5RAF6HpcKudlrDx2.",
+    "role": "member",
+    "createdAt": "2026-02-15T20:40:04.021Z"
+  },
+  {
+    "id": 3,
+    "username": "bob",
+    "email": "bob@site.test",
+    "password": "$2b$10$8b7jWKSMnGPfwHSYzy7Y5O0efMpk6fr3uBk0aZdGOstjiEH59e9Yy",
+    "role": "member",
+    "createdAt": "2026-02-15T20:40:04.091Z"
+  },
+  {
+    "id": 4,
+    "username": "librarian",
+    "email": "lib@library.com",
+    "password": "$2b$10$KABnseRZ6OwfdlhBY1hL9eP4onLzfWP2ooD0NtajVbpC1Z58sRHtq",
+    "role": "librarian",
+    "createdAt": "2026-02-15T20:40:04.160Z"
+  }
+]

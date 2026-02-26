@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "title": "The Pragmatic Programmer",
+    "author": "Andrew Hunt",
+    "isbn": "9780201616224",
+    "publicationYear": 1999,
+    "genre": "Programming",
+    "totalCopies": 4,
+    "availableCopies": 3,
+    "createdAt": "2026-02-15T20:40:03.936Z",
+    "updatedAt": "2026-02-15T20:40:03.936Z"
+  },
+  {
+    "id": 2,
+    "title": "Clean Code",
+    "author": "Robert C. Martin",
+    "isbn": "9780132350884",
+    "publicationYear": 2008,
+    "genre": "Programming",
+    "totalCopies": 3,
+    "availableCopies": 3,
+    "createdAt": "2026-02-15T20:40:03.936Z",
+    "updatedAt": "2026-02-15T20:40:03.936Z"
+  },
+  {
+    "id": 3,
+    "title": "You Don't Know JS",
+    "author": "Kyle Simpson",
+    "isbn": "9781491904244",
+    "publicationYear": 2015,
+    "genre": "Programming",
+    "totalCopies": 5,
+    "availableCopies": 5,
+    "createdAt": "2026-02-15T20:40:03.936Z",
+    "updatedAt": "2026-02-15T20:40:03.936Z"
+  },
+  {
+    "id": 4,
+    "title": "Eloquent JavaScript",
+    "author": "Marijn Haverbeke",
+    "isbn": "9781593279509",
+    "publicationYear": 2018,
+    "genre": "Programming",
+    "totalCopies": 2,
+    "availableCopies": 2,
+    "createdAt": "2026-02-15T20:40:03.936Z",
+    "updatedAt": "2026-02-15T20:40:03.936Z"
+  },
+  {
+    "id": 5,
+    "title": "Introduction to Algorithms",
+    "author": "Cormen, Leiserson, Rivest, Stein",
+    "isbn": "9780262033848",
+    "publicationYear": 2009,
+    "genre": "Computer Science",
+    "totalCopies": 2,
+    "availableCopies": 2,
+    "createdAt": "2026-02-15T20:40:03.936Z",
+    "updatedAt": "2026-02-15T20:40:03.936Z"
+  },
+  {
+    "id": 6,
+    "title": "Design Patterns",
+    "author": "Erich Gamma",
+    "isbn": "9780201633610",
+    "publicationYear": 1994,
+    "genre": "Software Engineering",
+    "totalCopies": 1,
+    "availableCopies": 1,
+    "createdAt": "2026-02-15T20:40:03.936Z",
+    "updatedAt": "2026-02-15T20:40:03.936Z"
+  },
+  {
+    "id": 7,
+    "title": "The Hobbit",
+    "author": "J.R.R. Tolkien",
+    "isbn": "9780547928227",
+    "publicationYear": 1937,
+    "genre": "Fiction",
+    "totalCopies": 3,
+    "availableCopies": 3,
+    "createdAt": "2026-02-15T20:40:03.936Z",
+    "updatedAt": "2026-02-15T20:40:03.936Z"
+  },
+  {
+    "id": 8,
+    "title": "1984",
+    "author": "George Orwell",
+    "isbn": "9780451524935",
+    "publicationYear": 1949,
+    "genre": "Fiction",
+    "totalCopies": 4,
+    "availableCopies": 4,
+    "createdAt": "2026-02-15T20:40:03.936Z",
+    "updatedAt": "2026-02-15T20:40:03.936Z"
+  }
+]

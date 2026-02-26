@@ -1,0 +1,53 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "postgresql"
+  // NOTE: `url` removed per Prisma v7 config changes.
+  // Connection URL for migrations is moved to `prisma/prisma.config.ts`.
+}
+
+enum SubscriptionStatus {
+  FREE_TRIAL
+  PENDING_PAYMENT
+  ACTIVE
+  EXPIRED
+  CANCELED
+}
+
+model User {
+  id              String    @id @default(uuid())
+  email           String    @unique
+  phone           String
+  freeAccessUntil DateTime?
+  createdAt       DateTime  @default(now())
+  subscription    Subscription?
+  quizzes         DailyQuizAccess[]
+}
+
+model Subscription {
+  id                 String              @id @default(uuid())
+  user               User                @relation(fields: [userId], references: [id])
+  userId             String              @unique
+  status             SubscriptionStatus  @default(FREE_TRIAL)
+  amountRwf          Int                 @default(2000)
+  phoneNumber        String
+  currentPeriodStart DateTime?
+  currentPeriodEnd   DateTime?
+  nextChargeAttemptAt DateTime?
+  lastTransactionRef String?
+  retryCount         Int                 @default(0)
+  cancelAtPeriodEnd  Boolean             @default(false)
+  createdAt          DateTime            @default(now())
+}
+
+model DailyQuizAccess {
+  id        String @id @default(uuid())
+  user      User   @relation(fields: [userId], references: [id])
+  userId    String
+  date      String
+  quizCount Int    @default(0)
+
+  @@unique([userId, date])
+}

@@ -1,0 +1,100 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Express Rate Limit — 6 Methods</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <h1>Express Rate Limit — 6 Methods</h1>
+  <p>Click a button to call the endpoint. Successful responses are green; rate-limit errors are orange/red.</p>
+
+  <div class="grid">
+    <div class="card">
+      <strong>Official (Memory Store)</strong>
+      <div class="meta">limit: 8 / window: 30s</div>
+      <div style="margin-top:10px">
+        <button onclick="call('GET','/general', 'generalOut')">Call /general</button>
+      </div>
+      <div id="generalOut" class="out small"></div>
+    </div>
+
+    <div class="card">
+      <strong>Custom Fixed Window</strong>
+      <div class="meta">limit: 10 / window: 30s</div>
+      <div style="margin-top:10px">
+        <button onclick="call('GET','/fixed', 'fixedOut')">Call /fixed</button>
+      </div>
+      <div id="fixedOut" class="out small"></div>
+    </div>
+
+    <div class="card">
+      <strong>Custom Sliding Window</strong>
+      <div class="meta">limit: 12 / window: 30s</div>
+      <div style="margin-top:10px">
+        <button onclick="call('GET','/sliding', 'slidingOut')">Call /sliding</button>
+      </div>
+      <div id="slidingOut" class="out small"></div>
+    </div>
+
+    <div class="card">
+      <strong>Token Bucket</strong>
+      <div class="meta">capacity: 15, refill: 0.5 tokens/sec</div>
+      <div style="margin-top:10px">
+        <button onclick="call('GET','/bucket', 'bucketOut')">Call /bucket</button>
+      </div>
+      <div id="bucketOut" class="out small"></div>
+    </div>
+
+    <div class="card">
+      <strong>Official + API Key</strong>
+      <div class="meta">limit: 15 / window: 30s (x-api-key header or IP)</div>
+      <div style="margin-top:10px">
+        <input id="apiKey" placeholder="x-api-key (optional)" style="padding:8px;border-radius:6px;border:1px solid #ccc;width:60%" />
+        <button onclick="call('GET','/key', 'keyOut')">Call /key</button>
+      </div>
+      <div id="keyOut" class="out small"></div>
+    </div>
+
+    <div class="card">
+      <strong>Login Limiter</strong>
+      <div class="meta">limit: 4 / window: 60s (POST /login)</div>
+      <div style="margin-top:10px">
+        <button onclick="call('POST','/login', 'loginOut')">Call POST /login</button>
+      </div>
+      <div id="loginOut" class="out small"></div>
+    </div>
+  </div>
+
+<script>
+async function call(method, path, outId) {
+  const out = document.getElementById(outId);
+  out.className = 'out small';
+  out.textContent = '...';
+
+  const headers = { 'Content-Type': 'application/json' };
+  if (path === '/key') {
+    const key = document.getElementById('apiKey').value.trim();
+    if (key) headers['x-api-key'] = key;
+  }
+
+  const opts = { method, headers };
+  if (method === 'POST') opts.body = JSON.stringify({ username: 'user', password: 'pass' });
+
+  try {
+    const r = await fetch(path, opts);
+    const json = await r.json().catch(()=>({}));
+    out.textContent = JSON.stringify(json, null, 2);
+    if (r.status === 429) {
+      out.className = 'out small err';
+    } else {
+      out.className = 'out small ok';
+    }
+  } catch (err) {
+    out.textContent = String(err);
+    out.className = 'out small err';
+  }
+}
+</script>
+</body>
+</html>

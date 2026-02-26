@@ -1,0 +1,32 @@
+[
+  {
+    "id": "be76d680-f5fd-4a5e-bf77-01c99246c887",
+    "name": "John Doe",
+    "email": "john@example.com",
+    "password": "$2b$12$PP4SDmm2HtiIa1Bs8KJrrO.EjnNeyHMY4COf1jc993FREwE1Us/.K",
+    "role": "student",
+    "bio": "",
+    "createdAt": "2026-02-12T08:25:04.888Z",
+    "updatedAt": "2026-02-12T08:25:04.888Z"
+  },
+  {
+    "id": "c142c2af-c407-46c8-ab17-58cd0280af95",
+    "name": "Ngoga Fidele",
+    "email": "ngoga@example.com",
+    "password": "$2b$12$uNNYzaLKOXBFRqk8isS.H.NkmlEpYUcJpTdrKsFXhCGipqqMcq3tC",
+    "role": "student",
+    "bio": "",
+    "createdAt": "2026-02-12T08:29:08.739Z",
+    "updatedAt": "2026-02-12T08:29:08.739Z"
+  },
+  {
+    "id": "40b16881-92c9-4303-9d6d-289eba73a26b",
+    "name": "New User",
+    "email": "new@example.com",
+    "password": "$2b$12$vwVTO/ocruoI2bnlODwGg.2A8T3FIwMS77U0RfdB8gcuAbEzAUdIG",
+    "role": "student",
+    "bio": "",
+    "createdAt": "2026-02-12T08:31:30.673Z",
+    "updatedAt": "2026-02-12T08:31:30.673Z"
+  }
+]
